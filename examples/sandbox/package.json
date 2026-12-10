@@ -1,8 +1,0 @@
-{
-  "name": "celld-sandbox-example",
-  "private": true,
-  "type": "module",
-  "dependencies": {
-    "@cloudflare/sandbox": "0.12.9"
-  }
-}
